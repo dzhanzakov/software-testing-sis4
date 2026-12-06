@@ -1,0 +1,17 @@
+# Environment and caches (not part of the submission)
+.venv/
+__pycache__/
+*.pyc
+.claude/
+
+# Course handout: the brief, not a deliverable
+Week12_*.md
+
+# Locust output that carries no information here (empty when there are no errors)
+results/*_exceptions.csv
+results/*_failures.csv
+
+# Kept on purpose: target.py, locustfile.py, run_all.py, summarize.py, requirements.txt,
+# README.md, PREDICTION.md, REPORT.md, AI_APPENDIX.md,
+# results/conditions.json, results/results_table.md,
+# results/users_*_stats.csv, results/users_*_stats_history.csv

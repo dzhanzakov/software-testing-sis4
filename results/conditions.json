@@ -1,0 +1,19 @@
+{
+  "started": "2026-12-06T21:13:49",
+  "machine": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "os": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.9",
+  "locust": "2.48.0",
+  "host": "http://127.0.0.1:8000",
+  "levels": [
+    25,
+    40,
+    50,
+    75,
+    100
+  ],
+  "spawn_rate": 10,
+  "measure_seconds": 60,
+  "note": "target and load generator on the same machine",
+  "finished": "2026-12-06T21:19:47"
+}
